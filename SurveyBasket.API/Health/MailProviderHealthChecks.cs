@@ -23,7 +23,6 @@ public class MailProviderHealthChecks(IOptions<MailSettings> mailSettings) : IHe
 		catch (Exception exception)
 		{
 			return await Task.FromResult(HealthCheckResult.Unhealthy(exception: exception));
-
 		}
 	}
 }
